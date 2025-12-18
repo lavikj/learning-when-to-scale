@@ -1,0 +1,27 @@
+# Core ML/DL
+torch>=2.0.0
+transformers>=4.36.0
+sentence-transformers>=2.2.0
+datasets>=2.14.0
+accelerate>=0.25.0
+
+# Cascade routing (from related-works)
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+loguru>=0.7.0
+hyperopt>=0.2.7
+
+# Modal for GPU inference
+modal>=0.56.0
+
+# Evaluation and visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+tqdm>=4.65.0
+
+# NLI model for semantic entropy
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
